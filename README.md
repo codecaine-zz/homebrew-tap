@@ -1,4 +1,4 @@
-# Homebrew Tap for Codecaine Utility Suite & File Manager (v1.6.21)
+# Homebrew Tap for Codecaine Utility Suite & File Manager (v1.6.22)
 
 Official Homebrew tap for [Codecaine Utility Suite & File Manager](https://github.com/codecaine-zz/bun_rad_studio) (macOS & Linux).
 
